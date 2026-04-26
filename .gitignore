@@ -1,0 +1,7 @@
+# 忽略打包临时文件
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
